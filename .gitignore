@@ -1,0 +1,19 @@
+# Entorno virtual
+.venv/
+
+# Los archivos de datos se descargan, no se versionan
+data/raw/*
+!data/raw/.gitkeep
+data/cleaned/*
+!data/cleaned/.gitkeep
+
+# Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secretos
+.env
+
+# Sistema
+Thumbs.db
